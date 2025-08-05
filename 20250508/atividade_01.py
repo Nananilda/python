@@ -1,0 +1,8 @@
+idade = int(15)
+altura = float(1.64)
+nome = str("Anna")
+estuda = bool(True)
+trabalha = bool(False)
+print("Nome: ", nome, " - idade: ", idade, " - altura: ", altura, " - estuda?: ", estuda)
+print("trabalha?: ", trabalha)
+print("não trabalha porque não passou na bolsa do SENAI")

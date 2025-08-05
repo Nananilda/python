@@ -1,0 +1,8 @@
+idade = int(15)
+altura = float(1.64)
+nome = str('Anna')
+estuda = bool(True)
+trabalha = bool(False)
+print(f'meu nome é {nome}, eu tenho {idade} anos e tenho {altura} de altura')
+print(f'eu estudo? {estuda}')
+print(f'eu trabalho? {trabalha}')
